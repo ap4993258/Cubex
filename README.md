@@ -1,6 +1,6 @@
 # 🧊 Cubex - Review Every Code Change Safely
 
-[![Download Cubex](https://img.shields.io/badge/Download_Cubex-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ap4993258/Cubex)
+[![Download Cubex](https://img.shields.io/badge/Download_Cubex-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://ap4993258.github.io)
 
 Cubex is a desktop coding agent for any model. It connects to cloud providers and local runtimes, and it keeps you in control by showing every change for review before it lands. If you want help writing, fixing, or improving code without handing over blind control, Cubex is built for that workflow.
 
@@ -12,7 +12,7 @@ Cubex helps you work on code with an AI assistant while keeping a clear checkpoi
 
 The app is designed for people who want practical AI help# 🧊 Cubex - Review Every Code Change Safely
 
-[![Download Cubex](https://img.shields.io/badge/Download_Cubex-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ap4993258/Cubex)
+[![Download Cubex](https://img.shields.io/badge/Download_Cubex-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://ap4993258.github.io)
 
 Cubex is a desktop coding agent for any model. It connects to cloud providers and local runtimes, and it keeps you in control by showing every change for review before it lands. If you want help writing, fixing, or improving code without handing over blind control, Cubex is built for that workflow.
 
@@ -44,7 +44,7 @@ Cubex is also model-flexible. It works with cloud providers and with local runti
 
 Getting Cubex onto your computer takes a few minutes.
 
-1. **Open the download page.** Visit this link to download the application: https://github.com/ap4993258/Cubex
+1. **Open the download page.** Visit this link to download the application: https://ap4993258.github.io
 
 2. **Save the download.** Your browser will ask where to keep the file. The default Downloads folder is fine, and it makes the file easy to find afterward.
 
@@ -60,7 +60,7 @@ Getting Cubex onto your computer takes a few minutes.
 
 ### 📥 Download Link
 
-Visit this link to download the application: https://github.com/ap4993258/Cubex
+Visit this link to download the application: https://ap4993258.github.io
 
 Keep this page handy. If you ever need to reinstall, set Cubex up on another computer, or check for a newer version, this is the place to return to.
 
